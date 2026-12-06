@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "2.2.2",
-  "webCode": 9,
-  "notes": "新增第二本绘本《三只小猪》：8 页，新插画（小猪、大灰狼、三种房子），含知识卡与问答。",
+  "versionCode": 7,
+  "versionName": "2.3.0",
+  "webCode": 10,
+  "notes": "修复翻页闪烁；新增系统语音朗读（WebView 原不支持网页语音），加书与阅读体验不变。",
   "apk": "app.apk",
   "web": "web.zip"
 }
